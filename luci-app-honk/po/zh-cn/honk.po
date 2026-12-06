@@ -180,6 +180,9 @@ msgstr "Clash API 密钥"
 msgid "Clear the Honk administrator account so the first-setup page opens again? Subscriptions, nodes and routing are kept. Honk will be stopped."
 msgstr "清掉 Honk 管理员账号、让首次设置页面重新出现？订阅、节点与路由都会保留；Honk 会被停止。"
 
+msgid "Collapse"
+msgstr "收起"
+
 msgid "Complete initial setup before enabling Honk."
 msgstr "请先完成首次设置，再启用 Honk。"
 
@@ -192,11 +195,11 @@ msgstr "配置备份"
 msgid "Configuration"
 msgstr "配置"
 
-msgid "The %s data file is incomplete (under 4 MiB). Download it again from Maintenance → Geo data."
-msgstr "%s 数据文件不完整（小于 4 MiB），请到「维护 → Geo 数据」重新下载。"
+msgid "The %s data file is incomplete. Update it from Maintenance → Geo data or the Doona panel."
+msgstr "%s 数据文件不完整，请到维护页 Geo 数据或 Doona 面板重新更新。"
 
-msgid "The %s data file is missing. Download it from Maintenance → Geo data."
-msgstr "缺少 %s 数据文件，请到「维护 → Geo 数据」下载。"
+msgid "The %s data file is missing. Update it from Maintenance → Geo data or the Doona panel."
+msgstr "缺少 %s 数据文件，请到维护页 Geo 数据或 Doona 面板更新。"
 
 msgid "Configuration applied and Honk is running."
 msgstr "配置已生效，Honk 已启动。"
@@ -372,6 +375,9 @@ msgstr "请输入用户名和密码。"
 msgid "Errors only"
 msgstr "仅错误"
 
+msgid "Expand"
+msgstr "展开"
+
 msgid "Export"
 msgstr "导出"
 
@@ -399,11 +405,11 @@ msgstr "Geo 数据源已保存。"
 msgid "GeoIP URL"
 msgstr "GeoIP 地址"
 
-msgid "GeoIP and GeoSite routing data can be updated here. Updates run in the background and reload Honk when done."
-msgstr "可在此更新 GeoIP 与 GeoSite 路由数据。更新在后台运行，完成后自动重载 Honk。"
-
 msgid "GeoSite URL"
 msgstr "GeoSite 地址"
+
+msgid "Shared /usr/share/v2ray/; auto-update here replaces core schedule."
+msgstr "共用 /usr/share/v2ray/；自动更新会接管核心定时。"
 
 msgid "Go to overview"
 msgstr "前往概况页"
@@ -413,9 +419,6 @@ msgstr "Honk"
 
 msgid "Honk configuration is unavailable."
 msgstr "Honk 配置不可用。"
-
-msgid "Honk core and LuCI can be upgraded here without leaving the management page. The package index refreshes in the background."
-msgstr "无需离开管理页面即可升级 Honk 核心与 LuCI。软件包索引会在后台刷新。"
 
 msgid "Honk could not load the proposed configuration."
 msgstr "Honk 无法加载准备写入的配置。"
@@ -1770,3 +1773,150 @@ msgstr "订阅名称，例如 MyAirport"
 
 msgid "Subscription name is required."
 msgstr "请输入订阅名称。"
+
+msgid "%d / %d"
+msgstr "%d / %d"
+
+msgid "%d · %d"
+msgstr "%d 组 · %d 条"
+
+msgid "6.12 stable"
+msgstr "6.12 正式版"
+
+msgid "6.6 compat"
+msgstr "6.6 实验版"
+
+msgid "Add below"
+msgstr "下方添加"
+
+msgid "All"
+msgstr "全部"
+
+msgid "Available"
+msgstr "可用"
+
+msgid "ByteDance"
+msgstr "字节跳动"
+
+msgid "Checks Honk system components and validates configuration without rewriting files."
+msgstr "检查 Honk 系统组件并校验配置，不改写文件。"
+
+msgid "Click to test"
+msgstr "点击测速"
+
+msgid "Concurrent TCP speedtest"
+msgstr "并发握手测速"
+
+msgid "Connectivity check"
+msgstr "连通性检测"
+
+msgid "Connectivity check failed"
+msgstr "连通性检测失败"
+
+msgid "Enabled"
+msgstr "已启用"
+
+msgid "External BTF"
+msgstr "外部 BTF"
+
+msgid "Fastest %dms"
+msgstr "最快 %dms"
+
+msgid "Filtered %d info"
+msgstr "已过滤 %d 条信息节点"
+
+msgid "Groups & rules"
+msgstr "分组与规则"
+
+msgid "Hide"
+msgstr "收起"
+
+msgid "IPv4 forward"
+msgstr "IPv4 转发"
+
+msgid "In config.dae"
+msgstr "已写入配置"
+
+msgid "Kernel & channel"
+msgstr "内核与通道"
+
+msgid "Kernel BTF"
+msgstr "内核 BTF"
+
+msgid "Latency"
+msgstr "延迟"
+
+msgid "Manual entries"
+msgstr "手动单节点"
+
+msgid "Missing"
+msgstr "缺失"
+
+msgid "Missing kmod-nft-queue"
+msgstr "缺少 kmod-nft-queue"
+
+msgid "Mounted"
+msgstr "已挂载"
+
+msgid "No enabled nodes found."
+msgstr "未找到已启用的节点。"
+
+msgid "No matching nodes."
+msgstr "没有匹配的节点。"
+
+msgid "Node latency test"
+msgstr "节点并发测速"
+
+msgid "Nodes"
+msgstr "节点"
+
+msgid "None"
+msgstr "无"
+
+msgid "Not mounted"
+msgstr "未挂载"
+
+msgid "Other"
+msgstr "其他"
+
+msgid "Paste links below"
+msgstr "下方粘贴导入"
+
+msgid "Probing TCP latency concurrently…"
+msgstr "正在并发握手测速……"
+
+msgid "Proxy conflicts"
+msgstr "冲突代理"
+
+msgid "Reachable %d / %d"
+msgstr "可达 %d / %d"
+
+msgid "Reachable only"
+msgstr "仅看可达"
+
+msgid "Reset"
+msgstr "重置"
+
+msgid "Retest"
+msgstr "重测"
+
+msgid "Search node…"
+msgstr "搜索节点……"
+
+msgid "Speedtest failed"
+msgstr "测速失败"
+
+msgid "Subscriptions"
+msgstr "订阅"
+
+msgid "Testing all nodes…"
+msgstr "正在测速全部节点……"
+
+msgid "Testing…"
+msgstr "检测中……"
+
+msgid "manual"
+msgstr "手动"
+
+msgid "timeout"
+msgstr "超时"
